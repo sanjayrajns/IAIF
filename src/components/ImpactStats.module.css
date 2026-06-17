@@ -1,0 +1,86 @@
+/* ═══════════════════════════════════════════════
+   ImpactStats — Screenshot-matching Premium Style
+   ═══════════════════════════════════════════════ */
+
+.statsSection {
+  background: var(--ivory);
+  padding: var(--space-8) 0;
+  border-top: 1px solid var(--hairline);
+  border-bottom: 1px solid var(--hairline);
+  position: relative;
+  overflow: hidden;
+}
+
+.statsGrid {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--outer-margin);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6) 0;
+}
+
+@media (min-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+}
+
+.statWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+/* Vertical divider lines between stats on desktop */
+@media (min-width: 768px) {
+  .statWrapper:not(:last-child) {
+    border-right: 1.5px solid var(--hairline);
+  }
+}
+
+/* Horizontal dividers for mobile stacking */
+@media (max-width: 767px) {
+  /* Give borders to create grids or leave it clean. Let's make odd columns have right border, or keep it simple. Stacking with spacing is clean. */
+  .statWrapper:nth-child(even) {
+    border-left: 1px solid var(--hairline);
+  }
+  .statWrapper:nth-child(1), .statWrapper:nth-child(2) {
+    border-bottom: 1px solid var(--hairline);
+    padding-bottom: var(--space-4);
+  }
+  .statWrapper:nth-child(3), .statWrapper:nth-child(4) {
+    padding-top: var(--space-4);
+  }
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-1);
+}
+
+.statValue {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 500;
+  color: var(--navy);
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.statLabel {
+  font-family: var(--font-body);
+  font-size: var(--text-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  color: var(--terracotta);
+  margin-top: 6px;
+}

@@ -1,0 +1,145 @@
+/* ============================================================
+   IAIF Design Tokens
+   Premium editorial design system
+   ============================================================ */
+
+:root {
+  /* ── Color: Primary ── */
+  --clr-primary:        #1B5E3B;
+  --clr-primary-dark:   #0D3B23;
+  --clr-primary-darker: #072818;
+  --clr-primary-light:  #2D7A50;
+  --clr-primary-muted:  #1B5E3B1A;
+
+  /* ── Color: Accent ── */
+  --clr-accent:         #4CAF6E;
+  --clr-accent-warm:    #A8D5BA;
+  --clr-accent-soft:    #E8F5ED;
+  --clr-accent-gold:    #C7963E;
+
+  /* ── Color: Surface ── */
+  --clr-surface:        #FAFAF7;
+  --clr-surface-warm:   #F5F3EE;
+  --clr-surface-green:  #F0F7F2;
+  --clr-surface-dark:   #0D3B23;
+  --clr-white:          #FFFFFF;
+
+  /* ── Color: Text ── */
+  --clr-text-primary:   #1A1A1A;
+  --clr-text-secondary: #5A5A5A;
+  --clr-text-muted:     #8A8A8A;
+  --clr-text-inverse:   #FFFFFF;
+  --clr-text-on-green:  #E8F5ED;
+
+  /* ── Color: Border ── */
+  --clr-border:         #E5E5E0;
+  --clr-border-light:   #F0F0EB;
+  --clr-border-green:   #2D7A5033;
+
+  /* ── Color: Overlay ── */
+  --clr-overlay:        rgba(13, 59, 35, 0.70);
+  --clr-overlay-light:  rgba(13, 59, 35, 0.45);
+
+  /* ── Color: State ── */
+  --clr-focus:          #4CAF6E;
+  --clr-error:          #C0392B;
+  --clr-success:        #27AE60;
+
+  /* ── Typography: Families ── */
+  --ff-display:  'Fraunces', 'Newsreader', 'Lora', 'Georgia', serif;
+  --ff-body:     'Inter', 'Public Sans', system-ui, -apple-system, sans-serif;
+
+  /* ── Typography: Scale ── */
+  --fs-display:  clamp(3rem, 5vw + 1rem, 5.5rem);
+  --fs-display-sm: clamp(2.5rem, 4vw + 0.5rem, 4rem);
+  --fs-h1:       clamp(2.25rem, 3vw + 0.5rem, 3rem);
+  --fs-h2:       clamp(1.75rem, 2vw + 0.5rem, 2rem);
+  --fs-h3:       clamp(1.25rem, 1.5vw + 0.25rem, 1.5rem);
+  --fs-h4:       1.125rem;
+  --fs-body:     1.0625rem;
+  --fs-body-sm:  0.9375rem;
+  --fs-caption:  0.8125rem;
+  --fs-label:    0.75rem;
+
+  /* ── Typography: Weights ── */
+  --fw-light:    300;
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+  --fw-black:    900;
+
+  /* ── Typography: Line Heights ── */
+  --lh-display:  1.08;
+  --lh-heading:  1.2;
+  --lh-body:     1.65;
+  --lh-tight:    1.35;
+
+  /* ── Typography: Letter Spacing ── */
+  --ls-tight:    -0.02em;
+  --ls-normal:   0;
+  --ls-wide:     0.04em;
+  --ls-wider:    0.08em;
+  --ls-widest:   0.12em;
+
+  /* ── Spacing ── */
+  --sp-1:  0.25rem;   /*  4px */
+  --sp-2:  0.5rem;    /*  8px */
+  --sp-3:  0.75rem;   /* 12px */
+  --sp-4:  1rem;      /* 16px */
+  --sp-5:  1.5rem;    /* 24px */
+  --sp-6:  2rem;      /* 32px */
+  --sp-7:  2.5rem;    /* 40px */
+  --sp-8:  3rem;      /* 48px */
+  --sp-9:  4rem;      /* 64px */
+  --sp-10: 5rem;      /* 80px */
+  --sp-11: 6rem;      /* 96px */
+  --sp-12: 8rem;      /* 128px */
+  --sp-13: 10rem;     /* 160px */
+
+  /* ── Section Spacing ── */
+  --section-gap:      clamp(5rem, 10vw, 10rem);
+  --section-gap-sm:   clamp(3rem, 6vw, 5rem);
+
+  /* ── Layout ── */
+  --max-width:        1280px;
+  --max-width-narrow: 900px;
+  --max-width-text:   720px;
+  --viewport-pad:     max(1.5rem, 5vw);
+
+  /* ── Borders ── */
+  --radius-sm:  4px;
+  --radius-md:  8px;
+  --radius-lg:  12px;
+  --radius-xl:  16px;
+  --radius-2xl: 24px;
+  --radius-pill: 100px;
+  --radius-full: 50%;
+
+  /* ── Shadows ── */
+  --shadow-xs:   0 1px 2px rgba(0,0,0,0.04);
+  --shadow-sm:   0 2px 8px rgba(0,0,0,0.06);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.08);
+  --shadow-lg:   0 8px 32px rgba(0,0,0,0.10);
+  --shadow-xl:   0 16px 48px rgba(0,0,0,0.12);
+  --shadow-card: 0 2px 12px rgba(27,94,59,0.06);
+  --shadow-glow: 0 0 0 3px rgba(76,175,110,0.25);
+
+  /* ── Transitions ── */
+  --ease-out:     cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:  cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast:     150ms;
+  --dur-normal:   300ms;
+  --dur-slow:     500ms;
+  --dur-reveal:   700ms;
+  --dur-counter:  1200ms;
+
+  /* ── Z-Index ── */
+  --z-base:      1;
+  --z-dropdown:  100;
+  --z-sticky:    200;
+  --z-overlay:   300;
+  --z-modal:     400;
+  --z-toast:     500;
+}

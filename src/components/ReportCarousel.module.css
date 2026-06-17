@@ -1,0 +1,138 @@
+/* ReportCarousel — horizontal scroll-snap, Acumen-style */
+
+.section {
+  background: var(--ivory);
+  padding: var(--section-pad-y) 0;
+  overflow: hidden;
+}
+
+.header {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--outer-margin);
+  margin-bottom: var(--space-6);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.navBtns {
+  display: flex;
+  gap: var(--space-1);
+  flex-shrink: 0;
+}
+
+.navBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--hairline);
+  background: var(--card-white);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--duration-normal) var(--ease-out);
+  color: var(--navy);
+}
+
+.navBtn:hover {
+  background: var(--navy);
+  color: var(--white);
+  border-color: var(--navy);
+}
+
+.navBtn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.track {
+  display: flex;
+  gap: var(--space-4);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 var(--outer-margin);
+  padding-bottom: var(--space-2);
+  /* Hide scrollbar */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 auto;
+  width: clamp(280px, 75vw, 380px);
+  scroll-snap-align: start;
+  background: var(--card-white);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: all var(--duration-normal) var(--ease-out);
+  cursor: pointer;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--navy-15);
+}
+
+.cardType {
+  font-family: var(--font-body);
+  font-size: var(--text-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  color: var(--terracotta);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 500;
+  color: var(--navy);
+  line-height: 1.25;
+}
+
+.cardExcerpt {
+  font-size: var(--text-small);
+  color: var(--charcoal);
+  opacity: 0.7;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--hairline);
+}
+
+.cardDate {
+  font-size: var(--text-caption);
+  color: var(--charcoal);
+  opacity: 0.5;
+  font-weight: 500;
+}
+
+.cardArrow {
+  width: 24px;
+  height: 24px;
+  color: var(--navy);
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.card:hover .cardArrow {
+  transform: translateX(4px);
+}

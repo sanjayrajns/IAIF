@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IAIF — Industry Academia Interaction Forum. Bridging the gap between academic curricula and industrial expectations to build Bharat's industry-ready workforce.">
+  <meta name="keywords" content="IAIF, Industry Academia, India, Bharat, Education, Workforce, Hackathons, Mentorship">
+  <title>IAIF — Industry Academia Interaction Forum</title>
+
+  <!-- Preconnect Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NonProfit",
+    "name": "Industry Academia Interaction Forum",
+    "alternateName": "IAIF",
+    "url": "#",
+    "description": "A collective of industry professionals volunteering to bridge the gap between academia and industry in Bharat.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "House of Hiranandani Hebbal, Kodigehalli Main Road, Devinagar",
+      "addressLocality": "Bengaluru",
+      "postalCode": "560094",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip to content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ════════════════════════════════════════════════════════════
+       HEADER
+       ════════════════════════════════════════════════════════════ -->
+  <header class="site-header transparent" id="site-header" role="banner">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Logo -->
+        <a href="index.html" class="header-logo" aria-label="IAIF Home">
+          <div class="header-logo-mark">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M14 28V12h2.5v16H14zm5-10h7c1.5 0 2.5.5 2.5 2.5S27.5 23 26 23h-7v-5zm2.5 2.5v2h4c.5 0 1-.25 1-1s-.5-1-1-1h-4z" fill="currentColor"/>
+              <path d="M12 8l8-4 8 4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <path d="M12 32l8 4 8-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="header-logo-text">IAIF</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-desktop" id="nav-desktop" aria-label="Primary navigation">
+          <a href="about.html" class="nav-link" data-mega="about">
+            About Us
+            <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+          <a href="programs.html" class="nav-link" data-mega="programs">
+            Programs
+            <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+          <a href="impact.html" class="nav-link">Impact</a>
+          <a href="get-involved.html" class="nav-link" data-mega="involve">
+            Get Involved
+            <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+          <a href="transparency.html" class="nav-link">Transparency</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="header-actions">
+          <a href="get-involved.html" class="btn btn-donate">
+            Join Us
+            <span class="btn-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+          <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega Menu: About -->
+    <div class="mega-menu" id="mega-about" role="region" aria-label="About submenu">
+      <div class="mega-menu-inner">
+        <div class="mega-menu-desc">
+          <h3>About IAIF</h3>
+          <p>A collective of distinguished professionals from premier institutions, volunteering to bridge the gap between academia and industry in Bharat.</p>
+        </div>
+        <div class="mega-menu-links">
+          <a href="about.html#mission" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Mission & Vision</h4>
+              <p>Our driving purpose and future goals</p>
+            </div>
+          </a>
+          <a href="about.html#values" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>The IAIF Code</h4>
+              <p>Our core values and principles</p>
+            </div>
+          </a>
+          <a href="about.html#leadership" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Leadership</h4>
+              <p>Meet our volunteer experts</p>
+            </div>
+          </a>
+          <a href="about.html#strategy" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Strategy</h4>
+              <p>Our core execution approach</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega Menu: Programs -->
+    <div class="mega-menu" id="mega-programs" role="region" aria-label="Programs submenu">
+      <div class="mega-menu-inner">
+        <div class="mega-menu-desc">
+          <h3>Our Programs</h3>
+          <p>Activities designed to move beyond traditional classroom learning, focusing on holistic development and industry readiness.</p>
+        </div>
+        <div class="mega-menu-links">
+          <a href="programs.html#ideathons" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Ideathons</h4>
+              <p>Bharat-first problem-solving sessions</p>
+            </div>
+          </a>
+          <a href="programs.html#hackathons" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Hackathons</h4>
+              <p>Intensive coding & hardware sprints</p>
+            </div>
+          </a>
+          <a href="programs.html#pbl" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Project-Based Learning</h4>
+              <p>Real-world industry problem solving</p>
+            </div>
+          </a>
+          <a href="programs.html#lectures" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Expert Lecture Series</h4>
+              <p>Talks by industry leaders</p>
+            </div>
+          </a>
+          <a href="programs.html#curriculum" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Curriculum Alignment</h4>
+              <p>Industry-relevant course design</p>
+            </div>
+          </a>
+          <a href="programs.html#faculty" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Faculty Development</h4>
+              <p>Workshops for educators</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mega Menu: Get Involved -->
+    <div class="mega-menu" id="mega-involve" role="region" aria-label="Get involved submenu">
+      <div class="mega-menu-inner">
+        <div class="mega-menu-desc">
+          <h3>Join the Movement</h3>
+          <p>Whether you're a student, educator, or industry leader — IAIF is your platform. Together, let's build a technically advanced, ethically sound, and proudly Bharat future.</p>
+        </div>
+        <div class="mega-menu-links">
+          <a href="get-involved.html#volunteer" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Volunteer Expert</h4>
+              <p>Share your knowledge for nation building</p>
+            </div>
+          </a>
+          <a href="get-involved.html#institution" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11m16-11v11M8 14v3m4-3v3m4-3v3"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Partner Institution</h4>
+              <p>Bring IAIF expertise to your campus</p>
+            </div>
+          </a>
+          <a href="get-involved.html#student" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>Student Registration</h4>
+              <p>Become industry-ready and nation-proud</p>
+            </div>
+          </a>
+          <a href="get-involved.html#iaif-club" class="mega-menu-link">
+            <div class="mega-menu-link-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="mega-menu-link-text">
+              <h4>IAIF Club</h4>
+              <p>Form a club on your campus</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <nav class="mobile-menu-nav">
+      <a href="about.html" class="mobile-menu-link">About Us</a>
+      <a href="programs.html" class="mobile-menu-link">Programs</a>
+      <a href="impact.html" class="mobile-menu-link">Impact</a>
+      <a href="get-involved.html" class="mobile-menu-link">Get Involved</a>
+      <a href="transparency.html" class="mobile-menu-link">Transparency</a>
+      <a href="contact.html" class="mobile-menu-link">Contact</a>
+    </nav>
+    <div class="mobile-menu-actions">
+      <a href="get-involved.html" class="btn btn-primary">
+        Join the Movement
+        <span class="btn-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════════════════════
+       MAIN CONTENT
+       ════════════════════════════════════════════════════════════ -->
+  <main id="main-content">
+
+    <!-- ── 1. HERO ── -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img src="assets/images/hero.png" alt="Indian university students collaborating with industry mentors in a modern classroom" loading="eager" width="1920" height="1080">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="container">
+          <div class="hero-inner">
+            <div class="hero-left">
+              <h1 class="hero-headline hero-animate">
+                Bridging Industry<br>
+                & <em>Academia</em>
+              </h1>
+            </div>
+            <div class="hero-right hero-animate hero-animate-delay-2">
+              <p class="hero-description">
+                A collective of distinguished professionals volunteering to align academic curricula with industrial expectations — building Bharat's industry-ready workforce.
+              </p>
+              <div class="hero-actions hero-animate hero-animate-delay-3">
+                <a href="get-involved.html" class="btn btn-donate">
+                  Join the Movement
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </a>
+                <a href="impact.html" class="btn btn-ghost text-inverse">
+                  See Our Impact
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 2. EDITORIAL INTRODUCTION ── -->
+    <section class="editorial-intro reveal" aria-label="Introduction">
+      <div class="container container-narrow">
+        <blockquote class="pull-quote">
+          "While the world's leading economies thrive on a rigorous interaction between industrial capital and intellectual capital, this synergy is still evolving in Bharat. We are here to bridge that gap."
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ── 3. IMPACT STATISTICS ── -->
+    <section class="stats-section section-sm" id="stats" aria-label="Impact statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-number">
+              <span class="stat-counter" data-target="9" data-suffix="+">0</span><span class="stat-suffix">+</span>
+            </div>
+            <p class="stat-label">Core Programs & Initiatives</p>
+          </div>
+          <div class="stat-item reveal reveal-delay-1">
+            <div class="stat-number">
+              <span class="stat-counter" data-target="5" data-suffix="+">0</span><span class="stat-suffix">+</span>
+            </div>
+            <p class="stat-label">Core Values Driving Every Decision</p>
+          </div>
+          <div class="stat-item reveal reveal-delay-2">
+            <div class="stat-number">
+              <span class="stat-counter" data-target="3" data-suffix="">0</span>
+            </div>
+            <p class="stat-label">Stakeholder Groups Empowered</p>
+          </div>
+          <div class="stat-item reveal reveal-delay-3">
+            <div class="stat-number">
+              <span class="stat-counter" data-target="1" data-suffix="">0</span>
+            </div>
+            <p class="stat-label">Unified Vision — Atmanirbhar Bharat</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 4. FEATURED PROGRAMS ── -->
+    <section class="section" id="programs" aria-label="Featured programs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="tag">What We Do</span>
+          <h2 class="h1 section-title">Programs & Initiatives</h2>
+          <p class="body-lg section-subtitle text-secondary">
+            Activities designed to move beyond traditional classroom learning, focusing on holistic development and industry readiness.
+          </p>
+        </div>
+        <div class="grid-cards grid-cards-3">
+          <!-- Card 1: Hackathons -->
+          <article class="program-card reveal">
+            <div class="program-card-image">
+              <img src="assets/images/program-hackathon.png" alt="Students participating in a hackathon event" loading="lazy" width="600" height="375">
+            </div>
+            <div class="program-card-body">
+              <span class="tag program-card-tag">Intensive Sprint</span>
+              <h3 class="program-card-title">Hackathons</h3>
+              <p class="program-card-outcome">Intensive coding and hardware sprints where students build functional prototypes under expert mentorship, prioritizing ethical design and data privacy.</p>
+              <a href="programs.html#hackathons" class="program-card-link">
+                Learn more
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+          <!-- Card 2: Expert Lectures -->
+          <article class="program-card reveal reveal-delay-1">
+            <div class="program-card-image">
+              <img src="assets/images/program-lecture.png" alt="Industry expert delivering a guest lecture to university students" loading="lazy" width="600" height="375">
+            </div>
+            <div class="program-card-body">
+              <span class="tag program-card-tag">Knowledge Transfer</span>
+              <h3 class="program-card-title">Expert Lecture Series</h3>
+              <p class="program-card-outcome">Regular sessions featuring industry stalwarts discussing emerging trends, corporate ethics, and the importance of integrity in professional life.</p>
+              <a href="programs.html#lectures" class="program-card-link">
+                Learn more
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+          <!-- Card 3: Project-Based Learning -->
+          <article class="program-card reveal reveal-delay-2">
+            <div class="program-card-image">
+              <img src="assets/images/program-pbl.png" alt="Engineering students collaborating on hands-on projects in a workshop" loading="lazy" width="600" height="375">
+            </div>
+            <div class="program-card-body">
+              <span class="tag program-card-tag">Applied Learning</span>
+              <h3 class="program-card-title">Project-Based Learning</h3>
+              <p class="program-card-outcome">Students work on real-world industry problems under joint mentorship of faculty and corporate leaders, moving beyond the textbook.</p>
+              <a href="programs.html#pbl" class="program-card-link">
+                Learn more
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="text-center" style="margin-top: var(--sp-9);">
+          <a href="programs.html" class="btn btn-secondary reveal">
+            View All Programs
+            <span class="btn-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 5. STORY / TESTIMONIAL ── -->
+    <section class="testimonial section" id="story" aria-label="Testimonial">
+      <div class="container">
+        <div class="testimonial-inner reveal">
+          <div class="testimonial-portrait">
+            <img src="assets/images/testimonial-portrait.png" alt="Portrait of a student who participated in IAIF programs" loading="lazy" width="350" height="467">
+          </div>
+          <div class="testimonial-content">
+            <span class="tag" style="margin-bottom: var(--sp-6); display: inline-flex;">Student Voice</span>
+            <blockquote class="testimonial-quote">
+              IAIF gave me more than technical skills — it gave me a sense of purpose. Working on real industry problems with expert mentors showed me how my career can contribute directly to Bharat's growth.
+            </blockquote>
+            <div class="testimonial-author">
+              <p class="testimonial-name">Placeholder — Awaiting approved testimonial</p>
+              <p class="testimonial-role">IAIF Program Participant</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 6. STAKEHOLDER VALUE ── -->
+    <section class="section bg-warm" id="stakeholders" aria-label="Stakeholder benefits">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="tag">The Stakeholder Advantage</span>
+          <h2 class="h1 section-title">Value for Everyone</h2>
+          <p class="body-lg section-subtitle text-secondary">
+            Our platform creates measurable value for students, institutions, and industry professionals alike.
+          </p>
+        </div>
+        <div class="grid-cards grid-cards-3">
+          <!-- Students -->
+          <div class="value-card reveal">
+            <div class="value-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h3 class="value-title">For Students</h3>
+            <p class="value-desc">Gain industry-ready technical and soft skills, build a portfolio of real-world projects, access mentors from premier global roles, and develop a professional identity rooted in integrity and national pride.</p>
+          </div>
+          <!-- Institutions -->
+          <div class="value-card reveal reveal-delay-1">
+            <div class="value-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11m16-11v11M8 14v3m4-3v3m4-3v3"/>
+              </svg>
+            </div>
+            <h3 class="value-title">For Institutions</h3>
+            <p class="value-desc">Align curricula with industry needs, improve placement records through direct industry exposure, access faculty development workshops, and open doors for collaborative research with corporate partners.</p>
+          </div>
+          <!-- Industry -->
+          <div class="value-card reveal reveal-delay-2">
+            <div class="value-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a4 4 0 00-8 0v2"/>
+              </svg>
+            </div>
+            <h3 class="value-title">For Industry Experts</h3>
+            <p class="value-desc">Give back your hard-earned knowledge, access fresh perspectives from young minds, play a tangible role in building Atmanirbhar Bharat, and identify high-potential talent before recruitment season.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 7. TRANSPARENCY MODULE ── -->
+    <section class="section" id="transparency" aria-label="Transparency and governance">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="tag">Accountability & Governance</span>
+          <h2 class="h1 section-title">Built on Transparency</h2>
+        </div>
+        <div class="trust-grid">
+          <div class="trust-item reveal">
+            <div class="trust-item-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="trust-item-title">Volunteer-Driven</h3>
+            <p class="trust-item-desc">Driven by passion to serve, not by profit</p>
+          </div>
+          <div class="trust-item reveal reveal-delay-1">
+            <div class="trust-item-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="trust-item-title">Ethical Standards</h3>
+            <p class="trust-item-desc">High integrity in every engagement</p>
+          </div>
+          <div class="trust-item reveal reveal-delay-2">
+            <div class="trust-item-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/></svg>
+            </div>
+            <h3 class="trust-item-title">Compliant Funding</h3>
+            <p class="trust-item-desc">Funds received without strings attached</p>
+          </div>
+          <div class="trust-item reveal reveal-delay-3">
+            <div class="trust-item-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <h3 class="trust-item-title">Nation-First Vision</h3>
+            <p class="trust-item-desc">Every activity tied to Samartha Bharat</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 8. NEWSLETTER ── -->
+    <section class="newsletter section-sm" id="newsletter" aria-label="Newsletter signup">
+      <div class="container">
+        <div class="newsletter-inner reveal">
+          <div class="newsletter-text">
+            <h2>Stay Connected</h2>
+            <p>Receive updates on programs, events, and opportunities to contribute to Bharat's growth.</p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" aria-label="Newsletter subscription">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Your email address" required aria-required="true">
+            <button type="submit" class="btn btn-white">
+              Subscribe
+              <span class="btn-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10m0 0L9 4m4 4L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ════════════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-main">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="header-logo-mark" style="color: var(--clr-accent-warm);">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" fill="none"/>
+                <path d="M14 28V12h2.5v16H14zm5-10h7c1.5 0 2.5.5 2.5 2.5S27.5 23 26 23h-7v-5zm2.5 2.5v2h4c.5 0 1-.25 1-1s-.5-1-1-1h-4z" fill="currentColor"/>
+                <path d="M12 8l8-4 8 4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <path d="M12 32l8 4 8-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="footer-logo-text">IAIF</span>
+          </div>
+          <p>Industry Academia Interaction Forum — a collective of professionals volunteering to bridge the gap between academic curricula and industrial expectations in Bharat.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+        <!-- Navigation -->
+        <div class="footer-col">
+          <h4>Organization</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html#mission">Mission & Vision</a></li>
+            <li><a href="about.html#values">Core Values</a></li>
+            <li><a href="about.html#leadership">Leadership</a></li>
+            <li><a href="about.html#strategy">Strategy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="programs.html#ideathons">Ideathons</a></li>
+            <li><a href="programs.html#hackathons">Hackathons</a></li>
+            <li><a href="programs.html#pbl">Project-Based Learning</a></li>
+            <li><a href="programs.html#lectures">Expert Lectures</a></li>
+            <li><a href="programs.html#curriculum">Curriculum Alignment</a></li>
+            <li><a href="programs.html#faculty">Faculty Development</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Engage</h4>
+          <ul>
+            <li><a href="get-involved.html">Join the Movement</a></li>
+            <li><a href="get-involved.html#volunteer">Volunteer Expert</a></li>
+            <li><a href="get-involved.html#institution">Partner Institution</a></li>
+            <li><a href="get-involved.html#student">Student Registration</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Industry Academia Interaction Forum (IAIF). All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="transparency.html">Governance</a>
+        </div>
+      </div>
+      <!-- Address -->
+      <div style="margin-top: var(--sp-6); padding-top: var(--sp-5); border-top: 1px solid rgba(255,255,255,0.06);">
+        <p style="font-size: var(--fs-caption); color: rgba(255,255,255,0.3); text-transform: none; letter-spacing: 0; max-width: none;">
+          House of Hiranandani Hebbal, Kodigehalli Main Road, Devinagar, Bengaluru — 560094, India
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

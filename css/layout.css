@@ -1,0 +1,194 @@
+/* ============================================================
+   IAIF Layout System
+   Grid, containers, and section composition
+   ============================================================ */
+
+/* ── Container ── */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--viewport-pad);
+  padding-right: var(--viewport-pad);
+}
+
+.container-narrow {
+  max-width: var(--max-width-narrow);
+}
+
+.container-text {
+  max-width: var(--max-width-text);
+}
+
+/* ── Sections ── */
+.section {
+  padding-top: var(--section-gap);
+  padding-bottom: var(--section-gap);
+}
+
+.section-sm {
+  padding-top: var(--section-gap-sm);
+  padding-bottom: var(--section-gap-sm);
+}
+
+.section-header {
+  margin-bottom: var(--sp-9);
+}
+
+.section-header .tag {
+  margin-bottom: var(--sp-5);
+}
+
+.section-header .section-title {
+  margin-bottom: var(--sp-5);
+}
+
+.section-header .section-subtitle {
+  color: var(--clr-text-secondary);
+  max-width: 600px;
+}
+
+/* ── Grid: Editorial Asymmetric ── */
+.grid-editorial {
+  display: grid;
+  gap: var(--sp-9);
+}
+
+.grid-60-40 {
+  grid-template-columns: 1.5fr 1fr;
+}
+
+.grid-55-45 {
+  grid-template-columns: 1.22fr 1fr;
+}
+
+.grid-50-50 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.grid-40-60 {
+  grid-template-columns: 1fr 1.5fr;
+}
+
+/* ── Grid: Cards ── */
+.grid-cards {
+  display: grid;
+  gap: var(--sp-7);
+}
+
+.grid-cards-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cards-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-cards-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* ── Flex Utilities ── */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-end {
+  align-items: flex-end;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.gap-1 { gap: var(--sp-1); }
+.gap-2 { gap: var(--sp-2); }
+.gap-3 { gap: var(--sp-3); }
+.gap-4 { gap: var(--sp-4); }
+.gap-5 { gap: var(--sp-5); }
+.gap-6 { gap: var(--sp-6); }
+.gap-7 { gap: var(--sp-7); }
+.gap-8 { gap: var(--sp-8); }
+.gap-9 { gap: var(--sp-9); }
+
+/* ── Horizontal Scroll-Snap ── */
+.scroll-snap-container {
+  display: flex;
+  gap: var(--sp-6);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: var(--viewport-pad);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: var(--sp-4);
+}
+
+.scroll-snap-container::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-snap-item {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}
+
+/* ── Sticky ── */
+.sticky-top {
+  position: sticky;
+  top: 0;
+}
+
+/* ── Full Bleed ── */
+.full-bleed {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+}
+
+/* ── Aspect Ratios ── */
+.aspect-16-9 {
+  aspect-ratio: 16 / 9;
+}
+
+.aspect-4-3 {
+  aspect-ratio: 4 / 3;
+}
+
+.aspect-3-2 {
+  aspect-ratio: 3 / 2;
+}
+
+.aspect-1-1 {
+  aspect-ratio: 1 / 1;
+}
+
+.aspect-3-4 {
+  aspect-ratio: 3 / 4;
+}
+
+/* ── Object Fit ── */
+.cover {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
